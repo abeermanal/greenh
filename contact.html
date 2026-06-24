@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="تواصل معنا وشاركنا رأيك – البيت الذكي المتكامل ينتظر كلماتك." />
+  <title>البيت الذكي المتكامل | تواصل معنا</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="العودة إلى الصفحة الرئيسية">
+        <span class="brand-mark">ب</span>
+        <span class="brand-copy">
+          <strong>البيت الذكي المتكامل</strong>
+          <small>Smart Integrated Home</small>
+        </span>
+      </a>
+
+      <!-- ===== حاوية التحكم (القائمة + الثيم) ===== -->
+      <div class="header-controls">
+        <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+        </button>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل المظهر">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+      <!-- ===== نهاية حاوية التحكم ===== -->
+
+      <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المشروع</a>
+        <a href="systems.html">الأنظمة الذكية</a>
+        <a href="gallery.html">معرض الصور</a>
+        <a href="specs.html">المواصفات التقنية</a>
+        <a href="team.html">الفريق</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+
+      <a class="header-cta" href="systems.html">الأنظمة</a>
+    </header>
+
+    <main class="page-stack">
+      <!-- ====== هيرو درامي ====== -->
+      <section class="page-hero reveal">
+        <span class="hero-kicker">💬 نبض التواصل</span>
+        <h1 class="page-title">كلماتكم تهمنا، وأصواتكم تلهمنا</h1>
+        <p class="page-lead">
+          هنا نفتح قلوبنا وأبوابنا لكم. كل سؤال، كل اقتراح، كل كلمة تحملونها إلينا هي وقود لرحلتنا.
+          شاركونا رؤيتكم، وأخبرونا كيف ترون البيت الذكي المتكامل بعيونكم.
+        </p>
+        <div class="page-hero__trail trail">
+          <a href="index.html">الرئيسية</a>
+          <span>›</span>
+          <span>اتصل بنا</span>
+        </div>
+      </section>
+
+      <!-- ====== نموذج التواصل والاستبيان ====== -->
+      <section class="section reveal">
+        <div class="contact-layout" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start;">
+
+          <!-- ====== العمود الأيمن: نموذج المراسلة ====== -->
+          <article class="contact-card reveal" style="grid-column: 1 / 2;">
+            <span class="eyebrow">📩 رسالة مباشرة</span>
+            <h3 style="margin: 12px 0 8px;">كلمنا على الخاص</h3>
+            <p style="color: var(--muted); margin-bottom: 20px;">
+              اترك لنا رسالة وسنعود إليك بأسرع وقت. ننتظر كلماتك بفارغ الصبر.
+            </p>
+
+            <!-- ===== النموذج (يعمل مع Formspree) ===== -->
+            <form id="contactForm" class="contact-form" action="https://formspree.io/f/xvzjzpzw" method="POST">
+
+              <div class="field">
+                <label for="name">👤 الاسم</label>
+                <input id="name" name="name" type="text" placeholder="اكتب اسمك الكريم" required />
+              </div>
+
+              <div class="field">
+                <label for="email">📧 البريد الإلكتروني</label>
+                <input id="email" name="email" type="email" placeholder="name@example.com" required />
+              </div>
+
+              <div class="field">
+                <label for="message">✍️ الرسالة</label>
+                <textarea id="message" name="message" rows="6" placeholder="اكتب لنا ما يجول في خاطرك..." required></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="submit" id="submitBtn">🚀 إرسال الرسالة</button>
+
+              <!-- ===== رسالة الحالة ===== -->
+              <div id="formStatus" style="margin-top: 16px; display: none; padding: 14px 18px; border-radius: 12px; font-weight: 700; transition: 0.3s ease;"></div>
+            </form>
+
+            <p style="color: var(--muted); font-size: 0.85rem; margin-top: 12px; text-align: center; border-top: 1px solid var(--line); padding-top: 14px;">
+              📌 سيتم إرسال رسالتك مباشرة إلى بريدي الإلكتروني. شكراً لتواصلك معنا.
+            </p>
+          </article>
+
+          <!-- ====== العمود الأيسر: روابط التواصل والاستبيان ====== -->
+          <aside class="contact-card reveal" style="grid-column: 2 / 3; display: flex; flex-direction: column; gap: 20px;">
+
+            <!-- وسائل التواصل -->
+            <div>
+              <span class="eyebrow">🌐 ابقَ على اتصال</span>
+              <h3 style="margin: 12px 0 8px;">تابع رحلتنا</h3>
+              <p style="color: var(--muted); margin-bottom: 16px;">
+                انضم إلينا على منصات التواصل، وكن جزءاً من مجتمع البيت الذكي.
+              </p>
+
+              <ul class="social-list" style="display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none;">
+                <li>
+                  <a href="https://web.facebook.com/abeer.mohammed.434089" target="_blank" rel="noreferrer" style="display: inline-flex; align-items: center; gap: 8px; padding: 0.6rem 1.2rem; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,0.03); transition: 0.3s ease;">
+                    <span style="font-size: 1.5rem;">📘</span>
+                    فيسبوك
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:abeermohammed66309@gmail.com" style="display: inline-flex; align-items: center; gap: 8px; padding: 0.6rem 1.2rem; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,0.03); transition: 0.3s ease;">
+                    <span style="font-size: 1.5rem;">📧</span>
+                    البريد
+                  </a>
+                </li>
+                <li>
+                  <a href="https://github.com/your-profile" target="_blank" rel="noreferrer" style="display: inline-flex; align-items: center; gap: 8px; padding: 0.6rem 1.2rem; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,0.03); transition: 0.3s ease;">
+                    <span style="font-size: 1.5rem;">🐙</span>
+                    GitHub
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- ====== استبيان جوجل فورم ====== -->
+            <div style="border-top: 1px solid var(--line); padding-top: 20px;">
+              <span class="eyebrow">📊 شاركنا رأيك</span>
+              <h3 style="margin: 12px 0 8px;">استبيان التقييم</h3>
+              <p style="color: var(--muted); margin-bottom: 16px;">
+                ساعدنا في تطوير المشروع. ملء الاستبيان لا يستغرق سوى دقيقتين، ولكن تأثيره كبير على مسيرتنا.
+              </p>
+
+              <a href="https://forms.gle/d3m4CNLVFRNskYy8A"
+                 target="_blank"
+                 rel="noreferrer"
+                 class="btn btn-primary"
+                 style="width: 100%; justify-content: center; padding: 0.9rem 1.5rem; font-size: 1.05rem; gap: 12px;">
+                <span style="font-size: 1.8rem;">📝</span>
+                املأ الاستبيان الآن
+              </a>
+              <p style="color: var(--muted); font-size: 0.85rem; margin-top: 10px; text-align: center;">
+                🔒 سيتم التعامل مع بياناتك بسرية تامة
+              </p>
+            </div>
+
+            <!-- ملاحظة سريعة -->
+            <div class="info-panel info-gap" style="border-color: var(--accent); background: rgba(94, 234, 212, 0.04); margin-top: 8px;">
+              <strong>💡 نصيحة المبرمجة</strong>
+              <p class="muted" style="font-size: 0.95rem; line-height: 1.6;">
+                "كل رسالة تصلني هي مصدر إلهام جديد. لا تتردد في مشاركة أي فكرة أو سؤال –
+                فأنتم شركاؤنا في الرحلة."
+              </p>
+              <cite style="display: block; margin-top: 8px; color: var(--accent); font-style: normal; font-weight: 700;">
+                — عبير محمد، مبرمجة ومطورة المشروع
+              </cite>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>البيت الذكي المتكامل</strong>
+        <div>نهاية الرحلة، لكن بداية تواصلنا معكم. شكراً لكونكم هنا.</div>
+      </div>
+      <div>© <span data-year></span> جميع الحقوق محفوظة</div>
+    </footer>
+  </div>
+
+  <!-- ===== كود JS مستقل (لا يعتمد على script.js الخارجي) ===== -->
+  <script>
+    (function() {
+      console.log("✅ صفحة التواصل تعمل بشكل مستقل");
+
+      // ====== ثيم الليل والنهار ======
+      const themeToggle = document.getElementById('themeToggle');
+      const htmlElement = document.documentElement;
+      const themeIcon = themeToggle?.querySelector('.theme-icon');
+
+      const setTheme = (theme) => {
+        htmlElement.setAttribute('data-theme', theme);
+        localStorage.setItem('site-theme', theme);
+        if (themeIcon) {
+          themeIcon.textContent = theme === 'light' ? '☀️' : '🌙';
+        }
+      };
+
+      const toggleTheme = () => {
+        const current = htmlElement.getAttribute('data-theme') || 'dark';
+        setTheme(current === 'dark' ? 'light' : 'dark');
+      };
+
+      const savedTheme = localStorage.getItem('site-theme');
+      if (savedTheme) {
+        setTheme(savedTheme);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+        setTheme('light');
+      }
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', toggleTheme);
+      }
+
+      // ====== سنة حقوق النشر ======
+      const yearNode = document.querySelector('[data-year]');
+      if (yearNode) {
+        yearNode.textContent = new Date().getFullYear();
+      }
+
+      // ====== زر القائمة ======
+      const menuToggle = document.querySelector('.menu-toggle');
+      const siteNav = document.querySelector('.site-nav');
+      if (menuToggle && siteNav) {
+        menuToggle.addEventListener('click', () => {
+          const isOpen = siteNav.classList.toggle('is-open');
+          menuToggle.classList.toggle('is-open', isOpen);
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+      }
+
+      // ====== معالجة نموذج Formspree ======
+      const form = document.getElementById('contactForm');
+      const statusDiv = document.getElementById('formStatus');
+      const submitBtn = document.getElementById('submitBtn');
+
+      if (form) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          submitBtn.disabled = true;
+          submitBtn.textContent = '⏳ جاري الإرسال...';
+
+          statusDiv.style.display = 'block';
+          statusDiv.textContent = '⏳ جاري إرسال رسالتك...';
+          statusDiv.style.background = 'rgba(94, 234, 212, 0.08)';
+          statusDiv.style.color = 'var(--text)';
+          statusDiv.style.border = '1px solid var(--line)';
+
+          try {
+            const formData = new FormData(form);
+            const response = await fetch(form.action, {
+              method: 'POST',
+              body: formData,
+              headers: { 'Accept': 'application/json' }
+            });
+
+            if (response.ok) {
+              statusDiv.textContent = '✅ تم إرسال رسالتك بنجاح! سنعود إليك قريباً. شكراً لك ❤️';
+              statusDiv.style.background = 'rgba(94, 234, 212, 0.12)';
+              statusDiv.style.borderColor = 'var(--accent)';
+              statusDiv.style.color = 'var(--accent)';
+              form.reset();
+            } else {
+              throw new Error('فشل الإرسال');
+            }
+          } catch (error) {
+            statusDiv.textContent = '❌ حدث خطأ أثناء الإرسال. يرجى المحاولة مرة أخرى أو مراسلتنا عبر البريد الإلكتروني.';
+            statusDiv.style.background = 'rgba(255, 143, 143, 0.08)';
+            statusDiv.style.borderColor = 'var(--danger)';
+            statusDiv.style.color = 'var(--danger)';
+            console.error('Formspree error:', error);
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = '🚀 إرسال الرسالة';
+          }
+        });
+      }
+
+      // ====== تفعيل تأثير الظهور (Reveal) ======
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && revealItems.length) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.14, rootMargin: '0px 0px -40px 0px' });
+        revealItems.forEach(item => observer.observe(item));
+      } else {
+        revealItems.forEach(item => item.classList.add('is-visible'));
+      }
+    })();
+  </script>
+</body>
+</html>

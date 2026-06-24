@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="البيت الذكي المتكامل - نموذج عملي يجمع بين الأمان وتوفير الطاقة والراحة باستخدام Arduino UNO." />
+  <title>البيت الذكي المتكامل | الرئيسية</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+  <a class="brand" href="index.html" aria-label="العودة إلى الصفحة الرئيسية">
+    <span class="brand-mark">ب</span>
+    <span class="brand-copy">
+      <strong>البيت الذكي المتكامل</strong>
+      <small>Smart Integrated Home</small>
+    </span>
+  </a>
+
+  <!-- ===== حاوية التحكم (القائمة + الثيم) ===== -->
+  <div class="header-controls">
+    <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span></span>
+    </button>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل المظهر">
+      <span class="theme-icon">🌙</span>
+    </button>
+  </div>
+  <!-- ===== نهاية حاوية التحكم ===== -->
+
+  <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">عن المشروع</a>
+    <a href="systems.html">الأنظمة الذكية</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="team.html">الفريق</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <a class="header-cta" href="about.html">ابدأ من هنا</a>
+</header>
+
+    <main class="page-stack">
+      <!-- ===================== قسم الهيرو (المقدمة) ===================== -->
+<section class="home-hero section reveal">
+  <div class="hero-grid">
+    <!-- الجزء الأيمن (النصوص) -->
+    <div class="hero-copy">
+      <span class="eyebrow">🏠   Green Home   </span>
+      <h1 class="home-title">البيت الذكي المتكامل<br><span style="color: var(--accent-2);">Smart Integrated Home</span></h1>
+      <p class="hero-lead">
+        منزل يجمع بين <strong>أمان الغاز</strong>، <strong>حماية الممتلكات</strong> من المطر， 
+        <strong>الري الموفر</strong> للمياه， <strong>الإنارة الذكية</strong> الموفرة للطاقة， 
+        وإدارة <strong>النفايات بشكل تشجيعي</strong>، كل ذلك بنظام تحكم واحد يعتمد على متحكم Arduino UNO.
+      </p>
+      <p class="hero-note">
+        وفر مواردك، حمِ منزلك، وعش براحة أكبر مع أنظمة تستجيب لبيئتك في لحظتها. 
+        هذا النموذج يجسد كيف يمكن للتكنولوجيا البسيطة أن تصنع فرقاً كبيراً في حياتنا اليومية.
+      </p>
+
+     <div class="hero-actions">
+  <a class="btn btn-primary btn-sm" href="systems.html">استكشف الأنظمة</a>
+  <a class="btn btn-secondary btn-sm" href="gallery.html">شاهد المعرض</a>
+</div>
+      <div class="hero-badges" aria-label="مؤشرات سريعة">
+        <span class="chip">⚡ 5 أنظمة ذكية</span>
+        <span class="chip">🛡️ أمان + توفير</span>
+        <span class="chip">🧠 Arduino UNO</span>
+        <span class="chip">🌱 صديق للبيئة</span>
+      </div>
+
+      <dl class="hero-stats" aria-label="ملخص المشروع">
+        <div class="hero-stat"><dt>الهدف الأساسي</dt><dd>أمان + توفير المياه والطاقة</dd></div>
+        <div class="hero-stat"><dt>المتحكم الرئيسي</dt><dd>Arduino UNO (3 لوحات)</dd></div>
+        <div class="hero-stat"><dt>نوع المشروع</dt><dd>نموذج تفاعلي متكامل</dd></div>
+        <div class="hero-stat"><dt>زمن الاستجابة</dt><dd>من فوري إلى 15 ثانية</dd></div>
+      </dl>
+    </div>
+
+    <!-- الجزء الأيسر (البطاقة الجديدة - بدلاً من البيت المعقد) -->
+    <div class="hero-card">
+      <!-- البطاقة الرئيسية التي تحل محل التصميم القديم -->
+      <div class="home-banner reveal" style="min-height: auto; padding: 28px 22px;">
+        <div class="banner-header">
+          <span class="eyebrow" style="background: rgba(94, 234, 212, 0.2);">🧩 نظرة سريعة</span>
+          <h3 style="margin: 12px 0 6px; font-size: clamp(1.2rem, 2vw, 1.5rem);">بيت واحد يضم 5 أنظمة تعمل بانسجام تام</h3>
+          <p style="color: var(--muted); margin: 0 0 18px; font-size: 0.95rem;">تصميم بصري يوضح توزيع الحلول الذكية في مختلف أنحاء المنزل.</p>
+        </div>
+
+        <!-- شبكة الأنظمة الخمسة (مرتبة وجاهزة لكل الأحجام) -->
+        <div class="system-showcase-grid">
+          <div class="sys-card">
+            <span class="sys-emoji">🔥</span>
+            <strong>كشف الغاز</strong>
+            <span class="sys-tag">إنذار + فتح نافذة</span>
+          </div>
+          <div class="sys-card">
+            <span class="sys-emoji">☔</span>
+            <strong>حماية الغسيل</strong>
+            <span class="sys-tag">استجابة فورية</span>
+          </div>
+          <div class="sys-card">
+            <span class="sys-emoji">💧</span>
+            <strong>الري الذكي</strong>
+            <span class="sys-tag">توفير الماء</span>
+          </div>
+          <div class="sys-card">
+            <span class="sys-emoji">💡</span>
+            <strong>الإنارة</strong>
+            <span class="sys-tag">توفير الطاقة</span>
+          </div>
+          <div class="sys-card">
+            <span class="sys-emoji">♻️</span>
+            <strong>الحاوية الذكية</strong>
+            <span class="sys-tag">تشجيع بيئي</span>
+          </div>
+        </div>
+
+        <!-- ملخص تقني سريع أسفل الشبكة -->
+        <div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center;">
+          <span style="color: var(--muted); font-size: 0.85rem;">🛠️ تعتمد على: <strong style="color: var(--text);">MQ-2, Rain, Soil, IR, Ultrasonic</strong></span>
+          <a href="systems.html" class="btn btn-primary btn-small" style="padding: 0.4rem 1.2rem;">استكشف التفاصيل ←</a>
+        </div>
+      </div>
+
+      <!-- البطاقات الإحصائية السفلية (ما زالت مرتبة) -->
+      <div class="stats-grid">
+        <div class="stat-card reveal"><strong>⚡ استجابة فورية</strong><p>أنظمة تتفاعل في أقل من 0.1 ثانية.</p></div>
+        <div class="stat-card reveal"><strong>🧩 تنفيذ احترافي</strong><p>كود متكامل ومُحسّن على Arduino IDE.</p></div>
+        <div class="stat-card reveal"><strong>🌍 توفير الموارد</strong><p>تقليل هدر المياه والطاقة بشكل ملحوظ.</p></div>
+        <div class="stat-card reveal"><strong>📢 جاهز للعرض</strong><p>نموذج متكامل للمعارض واللجان.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- ===================== قسم جوهر المشروع (بدلاً من أقسام الموقع) ===================== -->
+      <section class="section reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">💡 جوهر المشروع</span>
+            <h2>ماذا يقدم لك البيت الذكي؟</h2>
+          </div>
+          <p>حلول ذكية تغطي جوانب متعددة من الحياة اليومية باستخدام تقنيات ميسورة التكلفة.</p>
+        </div>
+
+        <div class="overview-grid">
+          <a class="overview-card reveal" href="about.html">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">🛡️</span>
+              <span class="arrow">←</span>
+            </div>
+            <strong>الأمان المنزلي</strong>
+            <p>حماية فورية من تسرب الغاز مع فتح النوافذ تلقائياً وإطلاق إنذار مسموع لحماية الأرواح.</p>
+          </a>
+
+          <a class="overview-card reveal" href="systems.html#wash">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">☔</span>
+              <span class="arrow">←</span>
+            </div>
+            <strong>حماية الممتلكات</strong>
+            <p>استشعار نزول المطر وإنقاذ الغسيل تلقائياً بإدخاله إلى الداخل قبل أن يبتل.</p>
+          </a>
+
+          <a class="overview-card reveal" href="systems.html#irrigation">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">💧</span>
+              <span class="arrow">←</span>
+            </div>
+            <strong>الري الموفر</strong>
+            <p>قياس رطوبة التربة وتشغيل المضخة فقط عند الحاجة، مما يوفر كميات كبيرة من المياه.</p>
+          </a>
+
+          <a class="overview-card reveal" href="systems.html#lighting">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">💡</span>
+              <span class="arrow">←</span>
+            </div>
+            <strong>الإنارة الذكية</strong>
+            <p>إضاءة الشوارع الداخلية عند مرور الأشخاص فقط، مع توفير هائل في استهلاك الكهرباء.</p>
+          </a>
+
+          <a class="overview-card reveal" href="systems.html#waste">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">♻️</span>
+              <span class="arrow">←</span>
+            </div>
+            <strong>التشجيع على التدوير</strong>
+            <p>حاوية تفتح تلقائياً وتعرض رسائل تحفيزية ونغمات تشجيعية لتشجيع سلوك إعادة التدوير.</p>
+          </a>
+
+          <a class="overview-card reveal" href="specs.html">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true">⚙️</span>
+              <span class="arrow">←</span>
+            </div>
+            <strong>تحكم متكامل</strong>
+            <p>ثلاث لوحات Arduino UNO تدير كل نظام بدقة متناهية مع جداول زمن استجابة واضحة.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===================== قسم الرؤية والتقنيات ===================== -->
+      <section class="section reveal">
+        <div class="content-grid">
+          <article class="quote-panel reveal">
+            <span class="eyebrow">🎯 رؤية المشروع</span>
+            <blockquote>
+              "بيت ذكي لا يقتصر على الأتمتة الباردة، بل يتفاعل مع احتياجاتك اليومية ليمنحك الأمان، 
+              الراحة، والاستدامة، باستخدام أدوات بسيطة ومتوفرة للجميع."
+            </blockquote>
+            <cite>— نموذج يثبت أن التكنولوجيا الذكية ليست حكراً على المكلف، بل هي متاحة للتنفيذ العملي.</cite>
+          </article>
+
+          <article class="info-panel reveal">
+            <span class="eyebrow">🧠 التقنيات المستخدمة</span>
+            <p class="muted" style="margin-bottom: 16px;">
+              تم تنفيذ النموذج باستخدام مجموعة متنوعة من الحساسات والمشغلات لضمان محاكاة واقعية ودقيقة:
+            </p>
+            <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; color: var(--muted-strong);">
+              <li style="display: flex; align-items: center; gap: 10px;">🔹 <strong>الحساسات:</strong> MQ-2، Rain Sensor، Soil Moisture، Ultrasonic، 4x IR</li>
+              <li style="display: flex; align-items: center; gap: 10px;">🔹 <strong>المشغلات:</strong> سيرفو موتور، ريلاي، مضخة مياه، بازر، شاشة LCD، لمبات LED</li>
+              <li style="display: flex; align-items: center; gap: 10px;">🔹 <strong>البرمجة:</strong> لغة C++ (Arduino IDE) مع خوارزميات تصفية ومنع التكرار.</li>
+            </ul>
+            <div class="page-actions" style="margin-top: 20px;">
+              <a class="btn btn-primary" href="specs.html">اطلع على المواصفات الكاملة</a>
+              <a class="btn btn-secondary" href="gallery.html">شاهد الصور والفيديو</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>البيت الذكي المتكامل</strong>
+        <div>نموذج عملي يجمع بين الأمان، توفير الطاقة، والاستدامة في منزل واحد.</div>
+      </div>
+      <div>© <span data-year></span> جميع الحقوق محفوظة</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

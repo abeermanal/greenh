@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="معرض الصور والفيديو – رحلة بصرية داخل مشروع البيت الذكي المتكامل." />
+  <title>البيت الذكي المتكامل | المعرض الفني</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="العودة إلى الصفحة الرئيسية">
+        <span class="brand-mark">ب</span>
+        <span class="brand-copy">
+          <strong>البيت الذكي المتكامل</strong>
+          <small>Smart Integrated Home</small>
+        </span>
+      </a>
+
+      <!-- ===== حاوية التحكم (القائمة + الثيم) ===== -->
+      <div class="header-controls">
+        <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+        </button>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل المظهر">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+      <!-- ===== نهاية حاوية التحكم ===== -->
+
+      <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المشروع</a>
+        <a href="systems.html">الأنظمة الذكية</a>
+        <a href="gallery.html">معرض الصور</a>
+        <a href="team.html">الفريق</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+
+      <a class="header-cta" href="specs.html">المواصفات</a>
+    </header>
+
+    <main class="page-stack">
+      <!-- ====== هيرو درامي ====== -->
+      <section class="page-hero reveal">
+        <span class="hero-kicker">🎨 معرض البيت الذكي</span>
+        <h1 class="page-title">رحلة بصرية في عالم الأتمتة</h1>
+        <p class="page-lead">
+          هنا نروي قصتنا بالصور والفيديو. كل صورة تهمس بحكاية، وكل مقطع يختصر جهداً. 
+          انطلق في هذه الرحلة، وتذوق جمال التكنولوجيا التي تخدم الإنسان.
+        </p>
+        <div class="page-hero__trail trail">
+          <a href="index.html">الرئيسية</a>
+          <span>›</span>
+          <span>معرض الصور</span>
+        </div>
+      </section>
+
+      <!-- ====== شرح المعرض ====== -->
+      <section class="section reveal">
+        <div class="content-grid">
+          <article class="quote-panel reveal">
+            <span class="eyebrow">📸 لغة الصورة</span>
+            <blockquote>
+              "الصورة أبلغ من ألف كلمة، والفيديو أبلغ من ألف صورة. في هذا المعرض، نقدم لك مشاهد حية 
+              من داخل المشروع، لتشاهد بأم عينيك كيف تتحول الأفكار إلى واقع ملموس."
+            </blockquote>
+            <cite>— كل صورة هنا تحمل قصة نجاح وتجربة عملية.</cite>
+          </article>
+
+          <aside class="info-panel reveal">
+            <span class="eyebrow">🖼️ ماذا ستجد؟</span>
+            <p class="muted">
+              صوراً للتوصيلات، لقطات من الكود، قراءات الـ Serial Monitor، وأخيراً فيديو نهائي 
+              يلخص رحلة المشروع بأكملها في مشهد واحد.
+            </p>
+            <div class="pill-row">
+              <span class="chip">🔌 دوائر الإنقاذ</span>
+              <span class="chip">💻 شاشة الكود</span>
+              <span class="chip">📊 قراءات حية</span>
+              <span class="chip">🎬 فيلم المشروع</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ====== معرض الصور (شبكة فنية) ====== -->
+      <section class="section reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">🖼️ صالات العرض</span>
+            <h2>كل نظام يحكي قصته بصورته</h2>
+          </div>
+          <p>اختر أي صالة، واستمع إلى همس الصورة.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- 1. كشف الغاز -->
+          <article class="gallery-card reveal" data-upload-card>
+            <div class="preview-box">
+              <video data-preview-video hidden controls></video>
+              <div class="preview-placeholder" data-preview-placeholder>
+                <strong>🔥 كشف الغاز</strong>
+                <p>لحظة إنذار وفتح النافذة – مشهد أمان حقيقي.</p>
+              </div>
+            </div>
+            <div class="upload-meta">
+              <div>
+                <h3>عين الأمان</h3>
+                <p>صورة التوصيلات أو لحظة الإنذار أثناء الاختبار.</p>
+              </div>
+              <label class="btn btn-secondary btn-small">
+                رفع صورة
+                <input type="file" accept="image/*,video/*" hidden data-preview-input />
+              </label>
+            </div>
+          </article>
+
+          <!-- 2. حماية الغسيل -->
+          <article class="gallery-card reveal" data-upload-card>
+            <div class="preview-box">
+              <video data-preview-video hidden controls></video>
+              <div class="preview-placeholder" data-preview-placeholder>
+                <strong>☔ حماية الغسيل</strong>
+                <p>السيرفو يتحرك بسرعة البرق لإنقاذ الغسيل.</p>
+              </div>
+            </div>
+            <div class="upload-meta">
+              <div>
+                <h3>حارس السماء</h3>
+                <p>مشهد حركة السيرفو أثناء المطر.</p>
+              </div>
+              <label class="btn btn-secondary btn-small">
+                رفع صورة
+                <input type="file" accept="image/*,video/*" hidden data-preview-input />
+              </label>
+            </div>
+          </article>
+
+          <!-- 3. الري الذكي -->
+          <article class="gallery-card reveal" data-upload-card>
+            <div class="preview-box">
+              <video data-preview-video hidden controls></video>
+              <div class="preview-placeholder" data-preview-placeholder>
+                <strong>💧 الري الذكي</strong>
+                <p>المضخة تعمل فقط عندما تحتاج التربة.</p>
+              </div>
+            </div>
+            <div class="upload-meta">
+              <div>
+                <h3>ساقي الحديقة</h3>
+                <p>صورة التربة الجافة ثم تشغيل المضخة.</p>
+              </div>
+              <label class="btn btn-secondary btn-small">
+                رفع صورة
+                <input type="file" accept="image/*,video/*" hidden data-preview-input />
+              </label>
+            </div>
+          </article>
+
+          <!-- 4. إنارة الشارع -->
+          <article class="gallery-card reveal" data-upload-card>
+            <div class="preview-box">
+              <video data-preview-video hidden controls></video>
+              <div class="preview-placeholder" data-preview-placeholder>
+                                <strong>💡 إنارة الشارع</strong>
+
+                <p>الضوء يضيء فقط عند المرور – مشهد توفير الطاقة.</p>
+              </div>
+            </div>
+            <div class="upload-meta">
+              <div>
+                <h3>الضوء الصامت</h3>
+                <p>لحظة إضاءة LED عند تحريك الجسم.</p>
+              </div>
+              <label class="btn btn-secondary btn-small">
+                رفع صورة
+                <input type="file" accept="image/*,video/*" hidden data-preview-input />
+              </label>
+            </div>
+          </article>
+
+          <!-- 5. الحاوية الذكية -->
+          <article class="gallery-card reveal" data-upload-card>
+            <div class="preview-box">
+              <video data-preview-video hidden controls></video>
+              <div class="preview-placeholder" data-preview-placeholder>
+                                <strong>♻️ الحاوية الذكية</strong>
+
+                <p>الغطاء يفتح والرسالة التشجيعية تظهر.</p>
+              </div>
+            </div>
+            <div class="upload-meta">
+              <div>
+                <h3>حاضنة البيئة</h3>
+                <p>صورة شاشة LCD مع رسالة الترحيب.</p>
+              </div>
+              <label class="btn btn-secondary btn-small">
+                رفع صورة
+                <input type="file" accept="image/*,video/*" hidden data-preview-input />
+              </label>
+            </div>
+          </article>
+
+          <!-- 6. الفيديو النهائي (نجم المعرض) -->
+          <article class="gallery-card reveal highlight-card" data-upload-card>
+            <div class="preview-box">
+              <video data-preview-video hidden controls></video>
+              <div class="preview-placeholder" data-preview-placeholder>
+                <strong>🎥 الفيلم النهائي</strong>
+                <p>دقيقة أو دقيقتان تلخص رحلة البيت الذكي بأكملها.</p>
+              </div>
+            </div>
+            <div class="upload-meta">
+              <div>
+                <h3>⭐ الخاتمة البصرية</h3>
+                <p>هنا تكمن قمة الإبداع – فيديو يجمع كل الأنظمة في مشهد واحد.</p>
+              </div>
+              <label class="btn btn-primary btn-small">
+                رفع الفيديو
+                <input type="file" accept="video/*" hidden data-preview-input />
+              </label>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>البيت الذكي المتكامل</strong>
+        <div>معرض يروي قصتنا بالصورة والصوت – فن الأتمتة المنزلية.</div>
+      </div>
+      <div>© <span data-year></span> جميع الحقوق محفوظة</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

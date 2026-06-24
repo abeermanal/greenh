@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="رحلة داخل أنظمة البيت الذكي المتكامل – تعرف على كل نظام وكيف يحول منزلك إلى مساحة ذكية ومريحة." />
+  <title>البيت الذكي المتكامل | الأنظمة الذكية</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="العودة إلى الصفحة الرئيسية">
+        <span class="brand-mark">ب</span>
+        <span class="brand-copy">
+          <strong>البيت الذكي المتكامل</strong>
+          <small>Smart Integrated Home</small>
+        </span>
+      </a>
+
+      <!-- ===== حاوية التحكم (القائمة + الثيم) ===== -->
+      <div class="header-controls">
+        <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+        </button>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل المظهر">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+      <!-- ===== نهاية حاوية التحكم ===== -->
+
+      <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المشروع</a>
+        <a href="systems.html">الأنظمة الذكية</a>
+        <a href="gallery.html">معرض الصور</a>
+        <a href="team.html">الفريق</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+
+      <a class="header-cta" href="gallery.html">المعرض</a>
+    </header>
+
+    <main class="page-stack">
+      <!-- ====== هيرو جديد وجذاب ====== -->
+      <section class="page-hero reveal">
+        <span class="hero-kicker">🧠 رحلة داخل المنزل</span>
+        <h1 class="page-title">ذكاء يتفاعل مع حياتك اليومية</h1>
+        <p class="page-lead">
+          تخيل منزلًا يفكر معك: يراقب الغاز لحمايتك، ينقذ غسيلك من المطر، يروي حديقتك فقط عند الحاجة، 
+          يضيء طريقك عند مرورك، ويشجعك على التدوير بنغمات تحفيزية. هذا ليس خيالاً، هذا مشروعنا.
+        </p>
+        <div class="page-hero__trail trail">
+          <a href="index.html">الرئيسية</a>
+          <span>›</span>
+          <span>الأنظمة الذكية</span>
+        </div>
+      </section>
+
+      <!-- ====== بطاقات الأنظمة بأسلوب قصصي ====== -->
+      <section class="section reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">⚙️ 5 أنظمة، 5 قصص</span>
+            <h2>كل نظام يحكي حكاية مختلفة</h2>
+          </div>
+          <p>اختر النظام الذي يثير فضولك، وتعرف على تقنياته وسرعة استجابته.</p>
+        </div>
+
+        <div class="system-grid">
+          <!-- 1. كشف الغاز -->
+          <article class="system-card reveal">
+            <div class="card-top">
+              <span class="system-icon" aria-hidden="true">🔥</span>
+              <span class="response-badge is-slow">5 - 15 ثانية</span>
+            </div>
+            <div>
+              <h3>كشف الغاز</h3>
+              <p>عين حساسة ترصد أي تسرب، وبمجرد أن تشم الخطر، تطلق الإنذار وتفتح النافذة لتطمئن قلبك.</p>
+            </div>
+            <ul class="system-specs">
+              <li>الحساس: MQ-2</li>
+              <li>المشغلات: سيرفو + بازر</li>
+              <li>اللوحة: الداخلية</li>
+            </ul>
+            <div class="system-actions">
+              <a class="btn btn-primary btn-small" href="gas.html">استكشف القصة</a>
+              <button class="btn btn-secondary btn-small" type="button" data-system-trigger="gas">معاينة سريعة</button>
+            </div>
+          </article>
+
+          <!-- 2. حماية الغسيل -->
+          <article class="system-card reveal">
+            <div class="card-top">
+              <span class="system-icon" aria-hidden="true">☔</span>
+              <span class="response-badge is-fast">&lt; 0.1 ثانية</span>
+            </div>
+            <div>
+              <h3>حماية الغسيل</h3>
+              <p>حارس أمين يراقب السماء، وعند أول قطرة مطر، يسحب الغسيل إلى الداخل بسرعة البرق.</p>
+            </div>
+            <ul class="system-specs">
+              <li>الحساس: Rain Sensor</li>
+              <li>المشغلات: سيرفو</li>
+              <li>اللوحة: الداخلية</li>
+            </ul>
+            <div class="system-actions">
+              <a class="btn btn-primary btn-small" href="wash.html">استكشف القصة</a>
+              <button class="btn btn-secondary btn-small" type="button" data-system-trigger="wash">معاينة سريعة</button>
+            </div>
+          </article>
+
+          <!-- 3. الري الذكي -->
+          <article class="system-card reveal">
+            <div class="card-top">
+              <span class="system-icon" aria-hidden="true">💧</span>
+              <span class="response-badge is-fast">فوري</span>
+            </div>
+            <div>
+              <h3>الري الذكي</h3>
+              <p>كأنك تضع إصبعك في التربة لتعرف عطشها، ثم تسقيها بالضبط عندما تحتاج، لا قبله ولا بعده.</p>
+            </div>
+            <ul class="system-specs">
+              <li>الحساس: Soil Moisture</li>
+              <li>المشغلات: ريليه + مضخة</li>
+              <li>اللوحة: الخارجية</li>
+            </ul>
+            <div class="system-actions">
+              <a class="btn btn-primary btn-small" href="irrigation.html">استكشف القصة</a>
+              <button class="btn btn-secondary btn-small" type="button" data-system-trigger="irrigation">معاينة سريعة</button>
+            </div>
+          </article>
+
+          <!-- 4. إنارة الشارع -->
+          <article class="system-card reveal">
+            <div class="card-top">
+              <span class="system-icon" aria-hidden="true">💡</span>
+              <span class="response-badge is-fast">&lt; 0.1 ثانية</span>
+            </div>
+            <div>
+              <h3>إنارة الشارع الذكية</h3>
+              <p>ضوء يظهر فقط عندما تمر، كأنه يهمس لك: "نحن هنا من أجلك"، ويوفر الطاقة في كل لحظة لا تحتاج فيها.</p>
+            </div>
+            <ul class="system-specs">
+              <li>الحساسات: 4 × IR</li>
+              <li>المشغلات: 4 × LED</li>
+              <li>اللوحة: الخارجية</li>
+            </ul>
+            <div class="system-actions">
+              <a class="btn btn-primary btn-small" href="lighting.html">استكشف القصة</a>
+              <button class="btn btn-secondary btn-small" type="button" data-system-trigger="lighting">معاينة سريعة</button>
+            </div>
+          </article>
+
+          <!-- 5. الحاوية الذكية -->
+          <article class="system-card reveal">
+            <div class="card-top">
+              <span class="system-icon" aria-hidden="true">♻️</span>
+              <span class="response-badge is-medium">0.2 - 0.3 ثانية</span>
+            </div>
+            <div>
+              <h3>الحاوية الذكية</h3>
+              <p>تفتح ذراعيها ترحيبًا بك، وتطلق نغمة تشجيعية، وتخبرك أنك جزء من الحل البيئي.</p>
+            </div>
+            <ul class="system-specs">
+              <li>الحساس: Ultrasonic</li>
+              <li>المشغلات: سيرفو + LCD + بازر</li>
+              <li>اللوحة: الحاوية</li>
+            </ul>
+            <div class="system-actions">
+              <a class="btn btn-primary btn-small" href="waste.html">استكشف القصة</a>
+              <button class="btn btn-secondary btn-small" type="button" data-system-trigger="waste">معاينة سريعة</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>البيت الذكي المتكامل</strong>
+        <div>صفحة تعرض الأنظمة الخمسة بأسلوب قصصي مشوق.</div>
+      </div>
+      <div>© <span data-year></span> جميع الحقوق محفوظة</div>
+    </footer>
+  </div>
+
+  <!-- ===== مودال ===== -->
+  <div class="modal" id="system-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="system-modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" data-modal-badge>تفاصيل النظام</span>
+          <h2 class="modal-title" id="system-modal-title" data-modal-title>عنوان النظام</h2>
+          <p class="modal-summary" data-modal-summary>ملخص قصير للنظام.</p>
+        </div>
+        <button class="modal-close" type="button" data-modal-close aria-label="إغلاق النافذة">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-grid">
+          <section class="modal-panel">
+            <h3>المواصفات الرئيسية</h3>
+            <dl class="detail-list">
+              <div><dt>الحساس</dt><dd data-modal-sensor>—</dd></div>
+              <div><dt>المشغلات</dt><dd data-modal-actuators>—</dd></div>
+              <div><dt>زمن الاستجابة</dt><dd data-modal-response>—</dd></div>
+              <div><dt>اللوحة</dt><dd data-modal-board>—</dd></div>
+              <div><dt>العتبات / المهلة</dt><dd data-modal-threshold>—</dd></div>
+              <div><dt>ملاحظة</dt><dd data-modal-note>—</dd></div>
+            </dl>
+          </section>
+
+          <section class="modal-panel">
+            <h3>كيف يعمل</h3>
+            <ol class="flow-steps" data-modal-steps></ol>
+            <div class="media-panel">
+              <strong>وسائط التجربة</strong>
+              <p data-modal-media>ضع هنا صورة أو GIF أو فيديو قصير يوضح عمل النظام.</p>
+            </div>
+          </section>
+        </div>
+
+        <div class="modal-footer">
+          <span class="hint">يمكنك استبدال الوسائط لاحقًا من صفحة المعرض أو إضافة فيديو العرض النهائي.</span>
+          <a class="btn btn-secondary btn-small" href="gallery.html">اذهب إلى المعرض</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="قصة مشروع البيت الذكي المتكامل: من الفكرة إلى التنفيذ، التحديات والحلول والإنجازات." />
+  <title>البيت الذكي المتكامل | رحلة المشروع</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="العودة إلى الصفحة الرئيسية">
+        <span class="brand-mark">ب</span>
+        <span class="brand-copy">
+          <strong>البيت الذكي المتكامل</strong>
+          <small>Smart Integrated Home</small>
+        </span>
+      </a>
+
+      <!-- ===== حاوية التحكم (القائمة + الثيم) ===== -->
+      <div class="header-controls">
+        <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+        </button>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل المظهر">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+      <!-- ===== نهاية حاوية التحكم ===== -->
+
+      <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المشروع</a>
+        <a href="systems.html">الأنظمة الذكية</a>
+        <a href="gallery.html">معرض الصور</a>
+        <a href="team.html">الفريق</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+
+      <a class="header-cta" href="systems.html">الأنظمة الذكية</a>
+    </header>
+
+    <main class="page-stack">
+      <!-- ===== البداية: ملخص مشوق ===== -->
+      <section class="page-hero reveal">
+        <span class="hero-kicker">🚀 رحلة البيت الذكي</span>
+        <h1 class="page-title">من فكرة بسيطة إلى نموذج متكامل</h1>
+        <p class="page-lead">
+          كل مشروع عظيم يبدأ بحلم صغير. هنا نروي قصة كيف تحولت فكرة "البيت الذكي المتكامل" 
+          من مجرد خيال إلى نموذج عملي يعمل وينفذ مهامه بكل دقة، وكيف تغلبنا على التحديات 
+          لنجعل التكنولوجيا في خدمة الإنسان والبيئة.
+        </p>
+        <div class="page-hero__trail trail">
+          <a href="index.html">الرئيسية</a>
+          <span>›</span>
+          <span>رحلة المشروع</span>
+        </div>
+      </section>
+
+      <!-- ===== الرحلة (قصة) ===== -->
+      <section class="section reveal">
+        <div class="about-grid">
+          <article class="quote-panel reveal">
+            <span class="eyebrow">💡 البداية</span>
+            <blockquote>
+              "كل شيء بدأ بملاحظة بسيطة: كم مرة ننسى الغسيل تحت المطر؟ كم مرة نترك الأضواء مضاءة دون فائدة؟ 
+              كم مرة نهدر الماء في الري؟ قررت أن أجمع هذه المشكلات اليومية في مشروع واحد يقدم حلولاً عملية 
+              باستخدام متحكم صغير وبعض الحساسات البسيطة."
+            </blockquote>
+            <cite>— الفكرة التي غيرت كل شيء</cite>
+          </article>
+
+          <aside class="info-panel reveal">
+            <span class="eyebrow">🧩 التحديات التي واجهتنا</span>
+            <ul class="member-list" style="margin-top: 8px;">
+              <li>اختيار الحساسات المناسبة لكل مهمة بدقة.</li>
+              <li>برمجة الأردوينو للتعامل مع عدة مداخل ومخارج في وقت واحد.</li>
+              <li>تصميم نموذج يجمع بين الجمال والوظيفة.</li>
+              <li>ضمان استجابة سريعة وموثوقة في جميع الظروف.</li>
+            </ul>
+            <div class="pill-row" style="margin-top: 12px;">
+              <span class="chip">MQ-2</span>
+              <span class="chip">Rain Sensor</span>
+              <span class="chip">Soil Moisture</span>
+              <span class="chip">Ultrasonic</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ===== الحلول والإنجازات ===== -->
+      <section class="section reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">✨ الحلول الذكية</span>
+            <h2>كيف تغلبنا على كل تحدٍ</h2>
+          </div>
+          <p>كل نظام صمم ليعالج مشكلة محددة ويقدم قيمة مضافة.</p>
+        </div>
+
+        <div class="motives-grid">
+          <article class="motives-card reveal">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <h3>سلامة الغاز</h3>
+            <p>حساس MQ-2 يراقب التركيز باستمرار، وعند أي تسرب يُطلق إنذارًا ويفتح النافذة تلقائيًا.</p>
+          </article>
+
+          <article class="motives-card reveal">
+            <span class="card-icon" aria-hidden="true">☔</span>
+            <h3>حماية الغسيل</h3>
+            <p>حساس المطر يكتشف أول قطرة ويحرك السيرفو لإدخال الغسيل في أقل من 0.1 ثانية.</p>
+          </article>
+
+          <article class="motives-card reveal">
+            <span class="card-icon" aria-hidden="true">💧</span>
+            <h3>ري ذكي موفر</h3>
+            <p>قياس رطوبة التربة بدقة وتشغيل المضخة فقط عند الجفاف، مما يوفر الماء ويحافظ على النباتات.</p>
+          </article>
+
+          <article class="motives-card reveal">
+            <span class="card-icon" aria-hidden="true">💡</span>
+            <h3>إنارة موفرة</h3>
+            <p>أربع حساسات IR ترصد الحركة وتشغل الأضواء عند المرور فقط، مع إمكانية تمديد المدة حسب الحاجة.</p>
+          </article>
+
+          <article class="motives-card reveal">
+            <span class="card-icon" aria-hidden="true">♻️</span>
+            <h3>حاوية تشجيعية</h3>
+            <p>تفتح تلقائياً وتعرض رسائل تحفيزية على شاشة LCD مع نغمة بسيطة لتشجيع إعادة التدوير.</p>
+          </article>
+
+          <article class="motives-card reveal">
+            <span class="card-icon" aria-hidden="true">🧠</span>
+            <h3>تكامل ذكي</h3>
+            <p>ثلاث لوحات Arduino UNO تعمل بتناسق تام، كل لوحة تدير مجموعة من الأنظمة دون تعارض.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== الإنجازات بالأرقام ===== -->
+      <section class="section reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">📊 ماذا أنجزنا؟</span>
+            <h2>البيت الذكي بالأرقام</h2>
+          </div>
+          <p>نتائج ملموسة تثبت فعالية المشروع وقيمته العملية.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <strong>⚡ 5 أنظمة</strong>
+            <p>تغطي جوانب متعددة: الأمان، حماية الممتلكات، توفير الماء، توفير الطاقة، والاستدامة.</p>
+          </div>
+          <div class="stat-card reveal">
+            <strong>🕒 استجابة فورية</strong>
+            <p>أقل من 0.1 ثانية في أنظمة المطر والإنارة، و5-15 ثانية في كشف الغاز لضمان الدقة.</p>
+          </div>
+          <div class="stat-card reveal">
+            <strong>💧 توفير الماء</strong>
+            <p>تشغيل المضخة فقط عند الحاجة يوفر ما يصل إلى 70% من استهلاك الري التقليدي.</p>
+          </div>
+          <div class="stat-card reveal">
+            <strong>🔋 توفير الطاقة</strong>
+            <p>الإضاءة الذكية تقلل الاستهلاك بنسبة تزيد عن 60% مقارنة بالإنارة المستمرة.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== الخاتمة والدعوة للاستكشاف ===== -->
+      <section class="section reveal">
+        <div class="content-grid">
+          <article class="quote-panel reveal">
+            <span class="eyebrow">🎯 الرسالة</span>
+            <blockquote>
+              "هذا المشروع ليس مجرد نموذج أكاديمي، بل دليل عملي على أن التكنولوجيا الذكية 
+              ليست حكراً على الشركات الكبرى، بل يمكن لأي شخص تنفيذها في منزله لتحسين جودة حياته 
+              وتوفير موارده وحماية أسرته."
+            </blockquote>
+            <cite>— من أجل بيوت أكثر أماناً واستدامة</cite>
+          </article>
+
+          <article class="info-panel reveal">
+            <span class="eyebrow">🚀 استكشف المزيد</span>
+            <p class="muted">
+              إذا أثارت رحلة البيت الذكي فضولك، ندعوك لاستكشاف الأنظمة بالتفصيل، ومشاهدة المعرض، 
+              والاطلاع على المواصفات التقنية التي تجعل هذا المشروع فريداً.
+            </p>
+            <div class="page-actions" style="margin-top: 16px;">
+              <a class="btn btn-primary" href="systems.html">استكشف الأنظمة</a>
+              <a class="btn btn-secondary" href="gallery.html">شاهد المعرض</a>
+              <a class="btn btn-secondary" href="specs.html">المواصفات</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>البيت الذكي المتكامل</strong>
+        <div>رحلة مشروع من الفكرة إلى التنفيذ، بأسلوب قصصي ملهم.</div>
+      </div>
+      <div>© <span data-year></span> جميع الحقوق محفوظة</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
